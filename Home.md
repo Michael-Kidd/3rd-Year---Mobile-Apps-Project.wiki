@@ -46,5 +46,5 @@ I will include screenshots and guides to each aspects of the program that curren
 
 ## Acknowledgments
 
-Ria Tamsey - For requesting the project.
-Damien Costello - for the introduction
+* Ria Tamsey - For requesting the project.
+* Damien Costello - for the introduction

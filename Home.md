@@ -42,5 +42,5 @@
 
 ## Acknowledgments
 
-Ria Tansey - For requesting the project.
+Ria Tamsey - For requesting the project.
 Damien Costello - for the introduction

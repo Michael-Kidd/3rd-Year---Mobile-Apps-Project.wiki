@@ -20,10 +20,10 @@ I will include screenshots and guides to each aspects of the program that curren
 ## Built With
 
 * [Ionic](https:///) - The Framework used
-** [Typescript](https:///)
-** [HTML](https:///)
-** [CSS](https:///)
-** [javascript](https:///)
+* [Typescript](https:///)
+* [HTML](https:///)
+* [CSS](https:///)
+* [javascript](https:///)
 * [Visual Studio Code](https://code.visualstudio.com/) - The Development text editor
 * [Cmder](http://cmder.net/) - Used in place of a command line or terminal
 

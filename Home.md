@@ -19,11 +19,11 @@ I will include screenshots and guides to each aspects of the program that curren
 
 ## Built With
 
-* [Ionic](https:///) - The Framework used
-* [Typescript](https:///)
-* [HTML](https:///)
-* [CSS](https:///)
-* [javascript](https:///)
+* [Ionic](https://ionicframework.com/) - The Framework used
+* [Typescript](https://www.typescriptlang.org/)
+* [HTML](https://www.w3schools.com/html/)
+* [CSS](https://www.w3schools.com/css/)
+* [javascript](https://www.javascript.com/)
 * [Visual Studio Code](https://code.visualstudio.com/) - The Development text editor
 * [Cmder](http://cmder.net/) - Used in place of a command line or terminal
 
